@@ -186,6 +186,7 @@ redirect_from:
   <section class="homepage-card" id="invited-talks">
     <header class="homepage-card__header"><h2>Invited Talks</h2></header>
     <ul class="reference-awards">
+      <li><a href="https://econworlds.org/activities/dai26-workshop/">DAI 2026 Agentic Economics Workshop</a> — “Economic World Models: Concepts, Systems, and Applications,” Hong Kong, Nov. 29, 2026.</li>
       <li><a href="https://www.x-agi.cc/schedule/">XAGI 2026</a> — “From Economic Agents to Agentic Economies: A Systems Blueprint for Economic World Models,” AI + Finance session, Beijing, Oct. 17, 2026.</li>
     </ul>
   </section>
